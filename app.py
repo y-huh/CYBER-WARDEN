@@ -12,8 +12,8 @@ app = Flask(__name__)
 # ==========================================
 # === НАСТРОЙКИ ===
 # ==========================================
-BOT_TOKEN = "9042206074:AAEpbWGGjjhPr_D3547Ody16Ttzn3sNfDCg"
-ADMIN_CHAT_ID = 1516333018  
+BOT_TOKEN = "BOTFATHER_API_KEY"
+ADMIN_CHAT_ID = TG_ADMIN_ID  
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "qwen2.5:3b"
